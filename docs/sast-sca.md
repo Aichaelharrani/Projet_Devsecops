@@ -30,6 +30,7 @@ L'application n'appelle pas cette bibliothèque : elle est présente, mais pas e
 
 | CVE | Paquet | Version | Version corrigée | CVSS | EPSS / KEV | Utilisé et exposé ? | Priorité |
 |---|---|---|---|---|---|---|---|
-| | | | | | | | |
+| CVE-2022-42889 | org.apache.commons:commons-text | 1.9 | 1.10.0 | 9.8 | 0,999 (27/12/2026) / absente de KEV | Non : aucun appel dans le code | Haute : critique et facile à corriger, mais non exploitable ici |
+Résultat : 1 vulnérabilité CRITICAL avant correction ; 0 après.
 
 Commande pour le pipeline : `trivy fs --scanners vuln --severity CRITICAL,HIGH --exit-code 1 .`

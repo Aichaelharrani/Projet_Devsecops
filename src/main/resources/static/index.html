@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mes tâches</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Mes tâches</h1><button id="logout" hidden>Se déconnecter</button></header>
+<main>
+<p id="msg" role="status"></p>
+<form id="login"><label>Utilisateur <input name="u" required autocomplete="username"></label>
+<label>Mot de passe <input name="p" type="password" required></label><button>Se connecter</button></form>
+<section id="app" hidden>
+<form id="task"><label>Titre <input name="title" maxlength="100" required></label>
+<label>Description <textarea name="description" maxlength="500"></textarea></label>
+<label>État <select name="status"><option value="TODO">À faire</option><option value="DOING">En cours</option><option value="DONE">Terminée</option></select></label>
+<button>Enregistrer</button> <button type="reset" class="alt">Annuler</button></form>
+<ul id="list"></ul></section></main>
+<script src="app.js"></script></body></html>
